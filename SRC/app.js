@@ -1,1 +1,5 @@
-const express = require('Express');
+const express = require('express');
+
+function greet() {
+console.log("Hello");
+}
