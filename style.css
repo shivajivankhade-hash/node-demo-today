@@ -1,3 +1,8 @@
 h1 {
     color: "red";
+    border: 2px solid yellow;
+    }
+
+    h2 {
+        color: "Green";
     }
